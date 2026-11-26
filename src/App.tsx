@@ -81,7 +81,7 @@ function App() {
                         <span className="text-gradient ml-4">Juvas</span>
                     </h1>
                     <p className="text-xl md:text-2xl text-gray-400 mb-10 max-w-2xl mx-auto leading-relaxed">
-                        Game Developer & C++ Specialist. <br className="hidden md:block" />
+                        Game Developer & C++ Programmer. <br className="hidden md:block" />
                         Building immersive systems and high-performance engines.
                     </p>
                     <div className="flex flex-col md:flex-row items-center justify-center gap-4">
