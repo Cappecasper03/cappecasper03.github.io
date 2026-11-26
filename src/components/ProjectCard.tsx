@@ -79,7 +79,7 @@ const ProjectCard = ({ title, description, topTags, techTags, footerText, link, 
                     {title}
                 </h3>
 
-                <p className={`text-gray-400 leading-relaxed mb-6 flex-grow ${link ? 'text-sm' : 'text-sm'}`}>
+                <p className="text-gray-400 text-sm leading-relaxed mb-6 flex-grow">
                     {description}
                 </p>
 
