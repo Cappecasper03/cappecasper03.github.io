@@ -96,8 +96,3 @@ pre,
     border-color: rgba(96, 165, 250, 0.3);
 }
 
-@layer utilities {
-    .scroll-smoth {
-        scroll-behavior: smooth;
-    }
-}
